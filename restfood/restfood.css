@@ -1,0 +1,469 @@
+body{
+    background-image: url("https://restfood.onlywebcoding.com.ua/images/bg-header.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow-x: hidden;
+    background-attachment: fixed;
+    color: white
+}
+.logo{
+    background-image: url("https://restfood.onlywebcoding.com.ua/images/logo.png");
+    height: 62px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 200px;
+   margin-left:60px;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    display: inline-block
+
+    
+
+}
+.menu a:hover{
+    color: #ffcc33;
+
+}
+li{
+    list-style: none;
+    
+
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+   width: 100%;
+   z-index: 1;
+    padding-top: 15px;
+   padding-bottom: 15px;
+   background: rgba(0, 0, 0, 0.5); 
+  
+  
+
+
+}
+.menu{
+    display: flex;
+    justify-content: space-around;
+    width: 783px;
+    margin-right: 60px;
+    padding-left: 60px;
+    padding-right: 60px;
+    
+}
+.main h1{
+    font-size: 75px;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    font-weight:900;
+  line-height: 1.2;
+    margin-top:190px;
+    padding-left: 60px;
+    padding-right: 60px;
+   
+    
+}
+.main p{
+    font-size: 19px;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+.book{
+    padding: 8px 16px;
+    height: 43px;
+    width: 198.72px;
+    font-size: 18px;
+    margin-top: 30px;
+    background-color: #ffcc33;
+    border: none;
+    border-radius: 5px;
+    font-weight: 900;
+    text-transform: uppercase;
+     font-family: 'Poppins', sans-serif;
+  margin-bottom: 90px;
+  margin-left: 60px;
+
+}
+.book:hover{
+    background-color: rgb(190, 191, 192);
+    color: white;
+}
+.ceneter h2{
+    
+    font-size: 40px;
+    font-weight: 900;
+      font-family: 'Poppins', sans-serif;
+      text-transform: uppercase;
+    
+}
+.s-img{
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+    
+}
+.ceneter img{
+    height: 70px;
+    width: 70px;
+    margin-top: 30px;
+}
+#specail{
+    background-color: black;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+.ceneter{
+    text-align: center;
+}
+.ceneter p{
+    color: #b8b8b8;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+    margin-bottom: 60px
+}
+.ss-img p{
+    color: #b8b8b8;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+    
+}
+.ss-img{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+   
+}
+.ss-img h3{
+    font-size: 18px;
+    font-weight: 900;
+    text-transform: uppercase;
+   font-family: 'Poppins', sans-serif;
+
+  
+} 
+ .ss-img .price{
+    font-size: 19px;
+    font-weight: 900;
+    color: #ffcc33;
+    margin: 0px 0px 20px;
+   
+     font-family: 'Poppins', sans-serif;
+}
+.arrow{
+    text-align: center;
+    padding-bottom: 90px;
+    
+
+}
+.food{
+    display: flex;
+  
+    padding-bottom: 120px;
+    background-image: url("https://restfood.onlywebcoding.com.ua/images/bg-pattern.jpg");
+    background-size: cover;
+    
+}
+.f-last{
+    display: flex;
+    padding-top:  60px;
+    margin-left: 50px;
+    justify-content: space-around;
+    text-align: center;
+} 
+
+.fod-img h2{
+    display: inline-block;
+    font-size: 40px; 
+    font-weight: 900;
+     font-family: 'Poppins', sans-serif;
+     text-transform: uppercase;
+     line-height: 1.2;
+    letter-spacing: -0.1px;
+    
+     
+    
+}
+.food-para{
+    padding-left: 60px;
+    
+}
+.food-para p{
+    font-size: 18px;
+    color: #b8b8b8;
+    margin-left: 15px;
+    letter-spacing: 1.2px;
+}
+
+.f-last h3{
+   font-weight: 900;
+   text-transform: uppercase;
+   font-family: 'Poppins', sans-serif;
+   font-size: 13px;
+   letter-spacing: -0.1px;
+
+}
+.pizza-bg{
+   height: 359px;
+   background-size: cover;
+   background-attachment: fixed;
+   background-repeat: no-repeat;
+   background-position: center,center;
+   width: 12120px;
+    
+   background-image: url("https://restfood.onlywebcoding.com.ua/images/bg-offer.png");
+}
+.pizza-bg h1{
+    padding-left: 60px;
+    font-size: 40px;
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.1px;
+    white-space: -0.1px;
+    margin: 0%;
+    padding-top: 90px;
+
+}
+
+.s-img h2{
+    display: inline-block;
+    font-size: 40px; 
+    font-weight: 900;
+     font-family: 'Poppins', sans-serif;
+     text-transform: uppercase;
+     line-height: 1.2;
+    letter-spacing: -0.1px;
+     
+}
+.s-img{
+    text-align: center;
+   padding-top: 30px;
+   white-space: -0.1px;
+   letter-spacing: -0.1px;
+}
+#sep{
+
+    background-color: black;
+    padding-left: 60px;
+    padding-right: 60px;
+   
+   
+
+}
+.p{
+     text-align: center;
+    font-size:18px;
+    color: #b8b8b8;
+    line-height: 1.5;
+    margin-bottom: 50px;
+}
+#sep-img{
+    display: flex;
+     margin-left: 60px;
+     margin-right: 60px;
+    text-align: center;  
+    justify-content: space-between;
+}
+#spe{
+     padding-bottom: 100px;
+     background-color: black;
+}
+.s-1 img{
+    
+   width: 243.75px;
+  height:  324.8px;
+
+ 
+}
+.s-1 h2{
+    font-size: 19px;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+    white-space: -0.1;
+
+}
+.s-1 p{
+    font-size: 18px;
+    color: #b8b8b8;
+}
+.our-menu{
+    background-image: url("https://restfood.onlywebcoding.com.ua/images/bg-pattern.jpg");
+    padding-bottom: 50px;
+    
+}
+.btn button{
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: 900;
+    
+    border: none;
+    padding: 8px 16px;
+    margin-right: 20px;
+ 
+}
+.btn{
+    text-align: center;
+   margin-top: 50px;
+   margin-bottom: 50px;
+}
+.btnn-2{
+    background-color: #b8b8b8;
+}
+.btnn-1{
+    background-color: #ffcc33;
+}
+.btnn-1:hover{
+    background-color: #b8b8b8;
+    color: white;
+}
+.our-img{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 60px;
+    margin-right: 60px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.s-1 img{
+    height: 245.75px;
+    width: 245.75px;
+}
+ .our-img .price{
+    font-size: 19px;
+    font-weight: 900;
+    color: #ffcc33;
+    margin: 0px 0px 20px;
+   
+     font-family: 'Poppins', sans-serif;
+}
+.img-gallary{
+    padding-bottom: 70px;
+    background-color: black;
+}
+.gallary-img{
+     margin-top: 30px;
+   text-align: center;
+}
+.gallary-img  img{
+ width: 371.66px;
+ height: 234.28px;
+ margin: 0%;
+ padding: 0%;
+}
+.tabel{
+    background-image: url("https://restfood.onlywebcoding.com.ua/images/bg-pattern.jpg");
+    padding-bottom: 50px;
+}
+.t-box{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top: 50px;
+}
+.form1{
+    display: flex;
+    margin-top: 130px;
+    
+}
+.form1 .c1{
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #ffcc33;
+    font-weight: 900;
+    font-family: 'Poppins', sans-serif;
+    margin-right: 45px;
+
+}
+.c1 input{
+    background-color: black;
+    border: none;
+    margin-top: 10px;
+    height: 40px;
+    width: 278.93px;
+    padding: 10px;
+}
+.open{
+    background-color: black;
+    width: 422px;
+    padding-bottom: 50px;
+    padding: 30px;
+}
+.open h3{
+    margin-top: 10px;
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+}
+.open p{
+    font-size: 18px;
+    color: #b8b8b8;
+}
+.c1 input:focus{
+border: 1px solid #ffcc33;
+ outline: none;
+}
+#line{
+    color: white; margin-bottom: 0%;
+    font-size: 18px;
+}
+.line{
+    margin-top: 50px;
+}
+.t-box .book{
+    margin-left: 15px;
+}
+.c-r{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 80px;
+}
+.contact{
+    background-color: black;
+    
+    text-align: center;
+}
+.c-r h3{
+    font-size: 20px;
+    margin: 0px 0px 20px;
+    font-weight: 900;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+}
+.c-r p{
+    font-size: 18px;
+}
+.n{
+    color: #ffcc33;
+    font-weight: 900;
+    font-size: 25px;
+     font-family: 'Poppins', sans-serif;
+}
+.c-b2{
+    margin-top: 10px;
+    font-size: 20px;
+}
+.lastp {
+    margin-top: 40px;
+    color: #b8b8b8;
+    font-size: 12px;
+}
